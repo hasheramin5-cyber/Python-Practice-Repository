@@ -23,4 +23,12 @@ Whether you're starting your Python journey, strengthening your fundamentals, or
 * Problem-Solving Practice
 * Regular Updates and Improvements
 
+## Contributors
+
+Thanks to everyone who has contributed to making this repository better.
+
+<a href="https://github.com/hasheramin5-cyber/Python-Practice-Repository/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=hasheramin5-cyber/Python-Practice-Repository&max=100&columns=12" alt="Python Practice Repository contributors" />
+</a>
+
 > **Note:** This repository is continuously maintained and expanded with new exercises, projects, and learning resources over time.

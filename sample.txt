@@ -34,6 +34,8 @@ Learning Philosophy:
 Projects:
 Python Practice Repository
 TermTint
+CUDA
+MCPWatch
 MNIST Neural Vision
 TinyMLP
 Deep Learning Lab
